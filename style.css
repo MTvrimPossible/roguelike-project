@@ -1,0 +1,57 @@
+/* Basic setup */
+body {
+    background-color: #1a1a1a; /* Dark background */
+    color: #f0f0f0;            /* Light text */
+    /* Use a classic monospace font for the RL feel */
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+}
+
+/* This creates our main 2-column layout:
+  - The first column (game-window) takes 3 "fractions" of the space.
+  - The second column (sidebar) takes 1 "fraction".
+*/
+#game-container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px; /* Space between columns */
+    padding: 20px;
+}
+
+/* The Game Window */
+#game-window {
+    background-color: #000;      /* Black background for the game */
+    border: 2px solid #555;
+    padding: 10px;
+    line-height: 1.1;            /* Tighten up the lines */
+    font-size: 18px;             /* Make ASCII slightly bigger */
+    overflow: hidden;            /* Hide any overflow */
+    color: #ccc;                 /* Default map color */
+}
+
+/* The Sidebar */
+#sidebar {
+    display: flex;
+    flex-direction: column; /* Stack stats and log vertically */
+    gap: 20px;
+}
+
+/* Stats and Log panels */
+#stats-panel,
+#message-log {
+    border: 2px solid #555;
+    background-color: #2a2a2a;
+    padding: 15px;
+}
+
+#message-log {
+    /* The log will fill any remaining space in the sidebar */
+    flex-grow: 1; 
+    overflow-y: auto; /* Add a scrollbar if messages get long */
+}
+
+h3 {
+    color: #fff;
+    border-bottom: 1px solid #777;
+    margin-top: 0;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Roguelike</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <pre id="game-window"></pre>
+        <div id="sidebar">
+            <div id="stats-panel">
+                <h3>Stats</h3>
+                <p>HP: 10 / 10</p>
+                <p>Location: Town Center</p>
+            </div>
+            <div id="message-log">
+                <h3>Log</h3>
+                <p>Welcome to your new home!</p>
+                <p>Use the Arrow Keys to move.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="engine.js"></script>
+    <script src="player.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
